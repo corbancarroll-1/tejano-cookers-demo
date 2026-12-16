@@ -1,0 +1,12 @@
+{
+  "_howto": "Update during the day. status is on, low or out. Change 'updated' to the time you edit it.",
+  "updated": "Sample board for the demo",
+  "items": [
+    { "name": "Brisket", "status": "low" },
+    { "name": "Pork ribs", "status": "on" },
+    { "name": "Sausage", "status": "on" },
+    { "name": "Turkey", "status": "on" },
+    { "name": "Half chicken", "status": "out" },
+    { "name": "Carne guisada", "status": "on" }
+  ]
+}

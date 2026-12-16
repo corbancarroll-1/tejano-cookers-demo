@@ -1,0 +1,14 @@
+{
+  "_howto": "Edit this one file to change hours. 24h times, Central Time. Set a day to null for closed.",
+  "timezone": "America/Chicago",
+  "openWord": "Pit's open",
+  "weekly": {
+    "sun": null, "mon": null,
+    "tue": { "open": "06:00", "close": "18:00" },
+    "wed": { "open": "06:00", "close": "18:00" },
+    "thu": { "open": "06:00", "close": "18:00" },
+    "fri": { "open": "06:00", "close": "18:00" },
+    "sat": { "open": "07:00", "close": "18:00" }
+  },
+  "exceptions": [ { "date": "2026-12-25", "closed": true, "label": "Christmas Day" } ]
+}
