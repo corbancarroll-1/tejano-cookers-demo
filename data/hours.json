@@ -3,12 +3,11 @@
   "timezone": "America/Chicago",
   "openWord": "Pit's open",
   "weekly": {
-    "sun": null, "mon": null,
-    "tue": { "open": "06:00", "close": "18:00" },
-    "wed": { "open": "06:00", "close": "18:00" },
-    "thu": { "open": "06:00", "close": "18:00" },
-    "fri": { "open": "06:00", "close": "18:00" },
-    "sat": { "open": "07:00", "close": "18:00" }
+    "sun": null, "mon": null, "tue": null,
+    "wed": { "open": "10:30", "close": "17:00" },
+    "thu": { "open": "10:30", "close": "17:00" },
+    "fri": { "open": "08:00", "close": "17:00" },
+    "sat": { "open": "08:00", "close": "16:00" }
   },
   "exceptions": [ { "date": "2026-12-25", "closed": true, "label": "Christmas Day" } ]
 }
